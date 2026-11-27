@@ -1,7 +1,4 @@
 {
-  "gemfiles/modular/style_local.gemfile:3010284027": [
-    [71, 23, 20, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 1851388465]
-  ],
   "lib/rack/openid.rb:2221114673": [
     [108, 32, 35, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 3827955158]
   ],
